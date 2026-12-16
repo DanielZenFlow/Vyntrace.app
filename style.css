@@ -61,6 +61,11 @@ footer a:hover{color:var(--ink)}
 .doc p{margin:12px 0 0}
 .doc ul{margin:12px 0 0;padding-left:20px}
 .doc li{margin-top:6px}
+.doc h3{margin:26px 0 0;font-size:17px;font-weight:600}
+.doc .tablewrap{margin-top:14px;overflow-x:auto;border-top:1px solid var(--ink)}
+.doc table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.55}
+.doc th{text-align:left;font-weight:600;color:var(--muted);padding:10px 12px 10px 0;border-bottom:1px solid var(--line)}
+.doc td{vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid var(--line)}
 .doc .note{margin-top:28px;padding:16px 18px;background:var(--card);border:1px solid var(--edge);font-size:15px}
 
 @media (max-width:760px){
